@@ -21,6 +21,25 @@
         <link rel="stylesheet" href="assets/css/slick.css">
         <link rel="stylesheet" href="assets/css/nice-select.css">
         <link rel="stylesheet" href="assets/css/style.css">
+
+        <style>
+            * {
+              box-sizing: border-box;
+            }
+            
+            .column {
+              float: left;
+              width: 33.33%;
+              padding: 5px;
+            }
+            
+            /* Clearfix (clear floats) */
+            .row::after {
+              content: "";
+              clear: both;
+              display: table;
+            }
+            </style>
 </head>
 
 <body>
@@ -120,32 +139,45 @@
 <body>
 <hr>
 
-<iframe width="1024" height="678" src="https://www.youtube.com/embed/9_9DGbxZBRY" style= "margin-left: 450px;" >
-</iframe>
-<div class="w3-content w3-display-container" style="max-width:800px">
-  <img class="mySlides" src="assets/img/Projects/Vuforia/Imagen1.png" style="width:100%">
-  <img class="mySlides" src="assets/img/Projects/Vuforia/Imagen2.png" style="width:100%">
-  <img class="mySlides" src="assets/img/Projects/Vuforia/Imagen3.png" style="width:100%">
-  <div class="w3-center w3-container w3-section w3-large w3-text-white w3-display-bottommiddle" style="width:100%">
-    <div class="w3-left w3-hover-text-khaki" onclick="plusDivs(-1)">&#10094;</div>
-    <div class="w3-right w3-hover-text-khaki" onclick="plusDivs(1)">&#10095;</div>
-    <span class="w3-badge demo w3-border w3-transparent w3-hover-white" onclick="currentDiv(1)"></span>
-    <span class="w3-badge demo w3-border w3-transparent w3-hover-white" onclick="currentDiv(2)"></span>
-    <span class="w3-badge demo w3-border w3-transparent w3-hover-white" onclick="currentDiv(3)"></span>
-  </div>
-</div>
+<div class="col-md-12 col-md-offset-2">
 
-<div class="w3-container" style="text-align: justify; margin-left: 100px;margin-right: 100px;">
-    <h2>D&D: Wrath of Silumgar</h2>
-    <p>The main goal of this project was introduced to augmented reality. We used the tool Vuforia in Unity to get it, once we implemented, we created a simple game with this.The main goal of this project was introduced to augmented reality. We used the tool Vuforia in Unity to get it, once we implemented, we created a simple game with this.</p>
-      <p>Using cards, Vuforia recognize if it was on the cam. If it was, it spawned 2 wizards, the first who target the enemy fired a fire ball, defeating the other wizard. The winner was the best of 3.</p> 
-    <h3>My contribution in this project was:</h3>
-    <ul style="list-style-type: square;">
-        <li>Design</li>
-        <li>Tea</li>
-        <li>Milk</li>
-    </ul>
+    <iframe width="1024" height="678" src="https://www.youtube.com/embed/9_9DGbxZBRY" style= "margin-left: 450px; margin-top: 1%;" >
+    </iframe>
+    <div class="w3-container" style="text-align: justify; margin-left: 23%; margin-right: 22%;">
+        <h2 style="color: black;">D&D: Wrath of Silumgar</h2>
+        <hr style="height:2px;border-width:0;color:gray;background-color:black">
+        <div  style="text-align: justify; margin-left: 0%;">
+        <p style="color: black; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Dungeons and Dragons: Wrath of Silumgas is an rpg game created for project II.<br> The game has been created by a team of seven people for four months. <a href="https://wilhelman.github.io/DD-Wrath-of-Silumgar/#team-members" style="color: rgb(199, 0, 0);">Here</a> you can see the partners. <br>
+            The game is for 1 player which takes the role of four adventurers who have to save the region of Silumgar. To reach it, you will have to overcome several maps full of enemies. Each time you pass one, you are offered several possibilities where to go,
+            so there is more than one way to get to the boss. As you advance the enemies will drop items to improve each adventurer both in armor and with spells.<br> To make this game different tools were used. These were
+            
+             <a href="https://pugixml.org/" style="color: rgb(199, 0, 0);">pugixml,</a>  <a href="https://www.mapeditor.org/" style="color: rgb(199, 0, 0);">Tiled,</a> and  <a href="https://www.geeksforgeeks.org/the-c-standard-template-library-stl/" style="color: rgb(199, 0, 0);">STL,</a></p>
+        </div>
+        <h2 style="color: black;">My contribution:</h2>
+        <hr style="height:2px;border-width:0;color:gray;background-color:black">
+        <div style="list-style-type: square; text-align: left; padding-bottom: 5%;">
+        <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Create maps</li>
+        <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Create icons in world map.</li>
+        <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Game narrative</li>
+        <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Design enemies in maps</li>
+        <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Balance</li>
     </div>
+        </div>
+
+            <div>
+            <div class="row" style="padding-bottom: 3%;">
+              <div class="column">
+                <img src="assets/img/Projects/Project II/loot.jpg" alt="Snow" style="width:100%; padding-left: 3%;">
+              </div>
+              <div class="column">
+                <img src="assets/img/Projects/Project II/ezgif.com-resize (3).gif" alt="Forest" style="width:100%">
+              </div>
+              <div class="column">
+                <img src="assets/img/Projects/Project II/path.jpg" alt="Mountains" style="width:100%; padding-right: 3%;">
+              </div>
+            </div>
+            
+            </div>
 <script>
 var slideIndex = 1;
 showDivs(slideIndex);
