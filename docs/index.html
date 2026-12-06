@@ -51,6 +51,10 @@ ul.clean span{color:var(--mut);float:right;font-size:14px}
 .panel .go{display:inline-block;margin-top:6px;font-weight:600;color:var(--acc)}
 @media(max-width:760px){.acc{flex-direction:column;height:auto}.panel{flex:none;height:64px;transition:height .4s}.panel.on{height:330px}
 .panel .vt{writing-mode:horizontal-tb;transform:none;left:18px;bottom:auto;top:20px}}
+.hero-grid{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.hero-txt{flex:1}
+.me{width:320px;height:400px;object-fit:cover;border-radius:22px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+@media(max-width:760px){.hero-grid{flex-direction:column-reverse;align-items:flex-start;gap:26px}.me{width:200px;height:250px}}
 footer{padding:34px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 </style>
 </head>
@@ -59,13 +63,16 @@ footer{padding:34px 0;color:var(--mut);font-size:14px;border-top:1px solid var(-
 <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
 
 <main>
-<div class="wrap hero">
+<div class="wrap hero hero-grid">
+  <div class="hero-txt">
   <small>Technical Artist · Barcelona</small>
   <h1>2D pipelines, <span>Spine</span> and asset optimisation</h1>
   <p>I take finished 2D art and animation into the engine, make it run fast and automate the repetitive work, so artists and developers ship cleaner and faster.</p>
   <a class="btn p" href="#projects">See projects</a>
   <a class="btn" href="https://github.com/VictorTirado">GitHub</a>
   <a class="btn" href="#contact">Contact</a>
+  </div>
+  <img class="me" src="assets/img/victor.webp" width="320" height="400" alt="Víctor Tirado">
 </div>
 
 <section id="about"><div class="wrap">
