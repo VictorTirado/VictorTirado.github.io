@@ -1,287 +1,55 @@
 <!doctype html>
-<html class="no-js" lang="zxx">
-
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Wizard's Power </title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
-
-   <!-- CSS here -->
-        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-        <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-        <link rel="stylesheet" href="assets/css/slicknav.css">
-        <link rel="stylesheet" href="assets/css/animate.min.css">
-        <link rel="stylesheet" href="assets/css/magnific-popup.css">
-        <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
-        <link rel="stylesheet" href="assets/css/themify-icons.css">
-        <link rel="stylesheet" href="assets/css/themify-icons.css">
-        <link rel="stylesheet" href="assets/css/slick.css">
-        <link rel="stylesheet" href="assets/css/nice-select.css">
-        <link rel="stylesheet" href="assets/css/style.css">
-        <style>
-             .button {
-  border: none;
-  color: white;
-  padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 16px;
-  margin: 4px 2px;
-  cursor: pointer;
-}
-        </style>
-</head>
-
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg"><link rel="alternate icon" href="assets/img/favicon.ico"><title>Wizard&#x27;s Power · Víctor Tirado</title><style>
+:root{--bg:#0f1420;--panel:#171e2e;--line:#27314a;--txt:#e8ecf5;--mut:#9aa6c0;--acc:#5eb3ff;--acc2:#8f7bff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(15,20,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+header b{font-size:17px}
+nav a{margin-left:22px;color:var(--mut);font-size:15px}nav a:hover{color:var(--txt);text-decoration:none}
+.hero{padding:84px 0 56px}
+.hero small{color:var(--acc);letter-spacing:.12em;text-transform:uppercase;font-size:13px;font-weight:600}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:10px 0 16px}
+.hero h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;color:var(--mut);font-size:18px;margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:9px;font-weight:600;margin:0 10px 10px 0;border:1px solid var(--line)}
+.btn.p{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#08101e;border:0}.btn:hover{text-decoration:none;filter:brightness(1.08)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 22px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--mut);font-size:15px}
+.proj{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.proj:hover{transform:translateY(-3px);border-color:var(--acc);text-decoration:none}
+.proj img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#0b0f19}
+.proj div{padding:16px 18px 18px}
+.proj h3{margin:0 0 4px;color:var(--txt)}
+.proj p{margin:0 0 10px;color:var(--mut);font-size:14.5px}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#0f1a30;border:1px solid var(--line);color:var(--acc);margin:0 5px 5px 0}
+.feat{border-color:#2f4a78;background:linear-gradient(180deg,#18233a,#171e2e)}
+ul.clean{list-style:none;padding:0;margin:0}ul.clean li{padding:7px 0;border-bottom:1px solid var(--line)}ul.clean li:last-child{border:0}
+ul.clean span{color:var(--mut);float:right;font-size:14px}
+footer{padding:34px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+.back{display:inline-block;margin:26px 0 0;color:var(--mut)}
+.proj-h{padding:44px 0 10px}.proj-h h1{font-size:clamp(28px,5vw,44px);margin:8px 0 0}
+.desc{color:var(--txt);max-width:760px;font-size:17px}.desc a{font-weight:600}
+.media{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:24px 0}
+.media img,.media iframe,.media video{width:100%;border-radius:12px;border:1px solid var(--line);background:#0b0f19}
+.media iframe{aspect-ratio:16/9;height:auto}
+ul.contrib{padding-left:20px}ul.contrib li{margin:6px 0}</style></head>
 <body>
-    <!-- Preloader Start -->
-    <div id="preloader-active">
-        <div class="preloader d-flex align-items-center justify-content-center">
-            <div class="preloader-inner position-relative">
-                <div class="preloader-circle"></div>
-                <div class="preloader-img pere-text">
-                    <img src="assets/img/logo/loder.jpg" alt="">
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Preloader Start -->
-    <header>
-        <!-- Header Start -->
-        <div class="header-area">
-                <div class="main-header  header-sticky">
-                    <div class="container-fluid">
-                        <div class="row align-items-center">
-                            <!-- Logo -->
-                            <div class="col-xl-2 col-lg-2 col-md-1">
-                                <div class="logo">
-                                    <a href="index.html"><img src="assets/img/logo/logo.png" alt=""></a>
-                                </div>
-                            </div>
-                            <div class="col-xl-10 col-lg-10 col-md-10">
-                                <div class="menu-main d-flex align-items-center justify-content-end">
-                                    <!-- Main-menu -->
-                                    <div class="main-menu f-right d-none d-lg-block">
-                                        <nav> 
-                                            <ul id="navigation">
-                                                <li><a href="index.html">Home</a></li>
-                                                <!-- <li><a href="about.html">About</a></li>
-                                                <li><a href="services.html">Services</a></li> -->
-                                                <li><a href="portfolio.html">projects</a></li>
-                                                <!-- <li><a href="#">Page</a>
-                                                    <ul class="submenu">
-                                                        <li><a href="blog.html">Blog</a></li>
-                                                        <li><a href="blog_details.html">Blog Details</a></li>
-                                                        <li><a href="elements.html">Element</a></li>
-                                                        <li><a href="portfolio_details.html">Portfolio Details</a></li>
-                                                    </ul>
-                                                </li> -->
-                                                <li><a href="contact.html">Contact</a></li>
-                                            </ul>
-                                        </nav>
-                                    </div>
-                                    <!-- <div class="header-right-btn f-right d-none d-xl-block ml-20">
-                                        <a href="#" class="btn header-btn">Get Free Consultent</a>
-                                    </div> -->
-                                </div>
-                            </div>   
-                            <!-- Mobile Menu -->
-                            <div class="col-12">
-                                <div class="mobile_menu d-block d-lg-none"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-        </div>
-        <!-- Header End -->
-    </header>
-    <main>
-
-        <!-- Hero Start -->
-        <div class="slider-area ">
-            <div class="slider-height2 d-flex align-items-center">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-xl-12">
-                            <div class="hero-cap">
-                                <h2>Wizard's Power</h2>
-                                <nav aria-label="breadcrumb ">
-                                    <ol class="breadcrumb">
-                                    <li class="breadcrumb-item"><a href="portfolio.html">Projects</a></li>
-                                    <li class="breadcrumb-item"><a href="#">Wizard's Power</a></li> 
-                                    </ol>
-                                </nav>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Hero End -->
-        <!-- ================ contact section start ================= -->
-        <title>W3.CSS</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<style>
-.mySlides {display:none}
-.w3-left, .w3-right, .w3-badge {cursor:pointer}
-.w3-badge {height:13px;width:13px;padding:0}
-</style>
-<body>
-
-
-
-
-    <div class="col-md-12 col-md-offset-2">
-
-<iframe width="1024" height="678" src="https://www.youtube.com/embed/iAVfr9ZQJWo" style= "margin-left: 450px; margin-top: 1%;" >
-</iframe>
-<div class="w3-container" style="text-align: justify; margin-left: 23%; margin-right: 22%;">
-    <h2 style="color: black;">Wizard's Power</h2>
-    <hr style="height:2px;border-width:0;color:gray;background-color:black">
-    <div  style="text-align: justify; margin-left: 0%;">
-    <p style="color: black; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Wizard's power is a side scroller created for development subject..<br> This game has been done by two people in four months. This company has been <a href="https://github.com/manelmourelo" style="color: rgb(199, 0, 0);">Manel Mourelo.</a> <br>
-        In the game, you take the control of a magician who has to across two levels to finally fight against the final boss, a drake, who has been destroying the town. Until you reach him, you must overcome different enemies that are in the town and unlock new spells with grimoires that are throughout the maps. <br>To make this game different tools were used. These were
-         <a href="https://pugixml.org/" style="color: rgb(199, 0, 0);">pugixml,</a>  <a href="https://www.mapeditor.org/" style="color: rgb(199, 0, 0);">Tiled,</a> and  <a href="https://visualstudio.microsoft.com/es/" style="color: rgb(199, 0, 0);">Visual Studio,</a></p>
-    </div>
-    <h2 style="color: black;">My contribution:</h2>
-    <hr style="height:2px;border-width:0;color:gray;background-color:black">
-    <div style="list-style-type: square; text-align: left; padding-bottom: 5%;">
-    <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Design maps in Tiled</li>
-    <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Design magician abilities.</li>
-    <li style="list-style-type: circle;  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;font-size: 16px;">Implement art ( character, enemies, boss, maps)</li>
-    <div style="margin-top: 2%;">
-        <a  href = "https://victortirado.github.io/Game-Development/"class="button"  style="background-color: rgb(207, 152, 0); border-radius: 4px;"type="button">Website</a>
-        <a  href = "https://github.com/VictorTirado/Game-Development/releases/tag/2.0"class="button"  style="background-color: rgb(0, 66, 207); border-radius: 4px;"type="button">Download</a>
-    </div>
-</div>
-    </div>
-    </div>
-    <div class="w3-content w3-display-container" style="max-width:800px;margin-bottom: 3%;">
-  <img class="mySlides" src="assets/img/Projects/Wizard's Power/Map1.png" style="width:100%">
-  <img class="mySlides" src="assets/img/Projects/Wizard's Power/abilities.png" style="width:100%">
-  <div class="w3-center w3-container w3-section w3-large w3-text-white w3-display-bottommiddle" style="width:100%">
-    <div class="w3-left w3-hover-text-khaki" onclick="plusDivs(-1)">&#10094;</div>
-    <div class="w3-right w3-hover-text-khaki" onclick="plusDivs(1)">&#10095;</div>
-    <span class="w3-badge demo w3-border w3-transparent w3-hover-white" onclick="currentDiv(1)"></span>
-    <span class="w3-badge demo w3-border w3-transparent w3-hover-white" onclick="currentDiv(2)"></span>
-
-  </div>
-</div>
-<script>
-var slideIndex = 1;
-showDivs(slideIndex);
-
-function plusDivs(n) {
-  showDivs(slideIndex += n);
-}
-
-function currentDiv(n) {
-  showDivs(slideIndex = n);
-}
-
-function showDivs(n) {
-  var i;
-  var x = document.getElementsByClassName("mySlides");
-  var dots = document.getElementsByClassName("demo");
-  if (n > x.length) {slideIndex = 1}
-  if (n < 1) {slideIndex = x.length}
-  for (i = 0; i < x.length; i++) {
-    x[i].style.display = "none";  
-  }
-  for (i = 0; i < dots.length; i++) {
-    dots[i].className = dots[i].className.replace(" w3-white", "");
-  }
-  x[slideIndex-1].style.display = "block";  
-  dots[slideIndex-1].className += " w3-white";
-}
-</script>
-
-</body>
-    </main>
-    <footer>
-        <!-- Footer Start-->
-        <div class="footer-area">
-            <div class="container">
-               <div class="footer-top footer-padding">
-                   <div class="row justify-content-center">
-                       <div class="col-lg-6">
-                            <div class="footer-top-cap text-center">
-                                <img src="assets/img/logo/logo2_footer.png" alt="">
-                               <span><a href="#">Víctor Tirado</a></span>
-                                <!-- <p>221B Baker Street, Post office Box 353 </p>
-                                <p>Park Road, USA - 215431</p> -->
-                            </div>
-                       </div>
-                   </div>
-               </div>
-                <div class="footer-bottom">
-                    <div class="row d-flex justify-content-between align-items-center">
-                        <div class="col-xl-9 col-lg-8">
-                            <div class="footer-copy-right">
-                                <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-                            </div>
-                        </div>
-                        <div class="col-xl-3 col-lg-4">
-                            <!-- Footer Social -->
-                            <!-- <div class="footer-social f-right">
-                                <a>Stay Connected</a>
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fas fa-globe"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                            </div> -->
-                        </div>
-                    </div>
-               </div>
-            </div>
-        </div>
-        <!-- Footer End-->
-    </footer>
-    <!-- Scroll Up -->
-    <div id="back-top" >
-        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
-    </div>
-
-    <!-- JS here -->
-	
-		<!-- All JS Custom Plugins Link Here here -->
-        <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
-		<!-- Jquery, Popper, Bootstrap -->
-		<script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
-        <script src="./assets/js/popper.min.js"></script>
-        <script src="./assets/js/bootstrap.min.js"></script>
-	    <!-- Jquery Mobile Menu -->
-        <script src="./assets/js/jquery.slicknav.min.js"></script>
-
-		<!-- Jquery Slick , Owl-Carousel Plugins -->
-        <script src="./assets/js/owl.carousel.min.js"></script>
-        <script src="./assets/js/slick.min.js"></script>
-		<!-- One Page, Animated-HeadLin -->
-        <script src="./assets/js/wow.min.js"></script>
-		<script src="./assets/js/animated.headline.js"></script>
-		
-		<!-- Nice-select, sticky -->
-        <script src="./assets/js/jquery.nice-select.min.js"></script>
-		<script src="./assets/js/jquery.sticky.js"></script>
-        <script src="./assets/js/jquery.magnific-popup.js"></script>
-
-        <!-- contact js -->
-        <script src="./assets/js/contact.js"></script>
-        <script src="./assets/js/jquery.form.js"></script>
-        <script src="./assets/js/jquery.validate.min.js"></script>
-        <script src="./assets/js/mail-script.js"></script>
-        <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
-        
-		<!-- Jquery Plugins, main Jquery -->	
-        <script src="./assets/js/plugins.js"></script>
-        <script src="./assets/js/main.js"></script>
-
-    </body>
-    
-</html>
+<header><div class="wrap"><b><a href="index.html" style="color:inherit">Víctor Tirado</a></b>
+<nav><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main><div class="wrap">
+<a class="back" href="index.html#projects">← All projects</a>
+<div class="proj-h"><small style="color:var(--acc);letter-spacing:.12em;text-transform:uppercase;font-size:13px;font-weight:600">Project</small><h1>Wizard&#x27;s Power</h1></div>
+<p class="desc"><b>Role:</b> level designer and artist · <b>Team:</b> 2 (with <a href="https://github.com/manelmourelo">Manel Mourelo</a>) · <b>Course:</b> Game Development, 4 months</p><p class="desc">A side scroller in which a wizard crosses two levels and fights a dragon that has been destroying the town. Along the way he defeats enemies and finds grimoires that unlock new spells.</p><p class="desc">Built in C++ with <a href="https://pugixml.org/">pugixml</a>, <a href="https://www.mapeditor.org/">Tiled</a> and <a href="https://visualstudio.microsoft.com/es/">Visual Studio</a>.</p>
+<div class="media"><iframe src="https://www.youtube.com/embed/iAVfr9ZQJWo" title="Wizard&#x27;s Power video" allowfullscreen loading="lazy"></iframe><img src="assets/img/Projects/Wizard's Power/Map1.png" alt="Wizard&#x27;s Power" loading="lazy"><img src="assets/img/Projects/Wizard's Power/abilities.png" alt="Wizard&#x27;s Power" loading="lazy"></div>
+<h2>My contribution</h2><ul class='contrib'><li>Designed the maps in Tiled.</li><li>Designed the wizard's abilities.</li><li>Implemented the art: character, enemies, boss and maps.</li></ul>
+<p style="margin:24px 0 0"><a class="btn " href="https://victortirado.github.io/Game-Development/">Website</a><a class="btn p" href="https://github.com/VictorTirado/Game-Development/releases/tag/2.0">Download</a></p>
+</div></main>
+<footer><div class="wrap">© Víctor Tirado · Barcelona</div></footer></body></html>

@@ -1,393 +1,125 @@
 <!doctype html>
-<html class="no-js" lang="zxx">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>Víctor Tirado </title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="manifest" href="site.webmanifest">
-		<link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Víctor Tirado · Technical Artist</title>
+<meta name="description" content="Technical Artist specialised in 2D pipelines, Spine, asset optimisation and tools. Portfolio of game projects.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg"><link rel="alternate icon" href="assets/img/favicon.ico">
+<style>
+:root{--bg:#0f1420;--panel:#171e2e;--line:#27314a;--txt:#e8ecf5;--mut:#9aa6c0;--acc:#5eb3ff;--acc2:#8f7bff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(15,20,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+header b{font-size:17px}
+nav a{margin-left:22px;color:var(--mut);font-size:15px}nav a:hover{color:var(--txt);text-decoration:none}
+.hero{padding:84px 0 56px}
+.hero small{color:var(--acc);letter-spacing:.12em;text-transform:uppercase;font-size:13px;font-weight:600}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:10px 0 16px}
+.hero h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;color:var(--mut);font-size:18px;margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:9px;font-weight:600;margin:0 10px 10px 0;border:1px solid var(--line)}
+.btn.p{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#08101e;border:0}.btn:hover{text-decoration:none;filter:brightness(1.08)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 22px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--mut);font-size:15px}
+.proj{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.proj:hover{transform:translateY(-3px);border-color:var(--acc);text-decoration:none}
+.proj img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#0b0f19}
+.proj div{padding:16px 18px 18px}
+.proj h3{margin:0 0 4px;color:var(--txt)}
+.proj p{margin:0 0 10px;color:var(--mut);font-size:14.5px}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#0f1a30;border:1px solid var(--line);color:var(--acc);margin:0 5px 5px 0}
+.feat{border-color:#2f4a78;background:linear-gradient(180deg,#18233a,#171e2e)}
+ul.clean{list-style:none;padding:0;margin:0}ul.clean li{padding:7px 0;border-bottom:1px solid var(--line)}ul.clean li:last-child{border:0}
+ul.clean span{color:var(--mut);float:right;font-size:14px}
+.acc{display:flex;gap:10px;height:430px}
+.panel{position:relative;flex:1;min-width:0;border-radius:16px;overflow:hidden;background:var(--bg) center/cover,#0b0f19;border:1px solid var(--line);transition:flex .45s cubic-bezier(.2,.8,.2,1),border-color .2s;color:var(--txt)}
+.panel::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,32,.35),rgba(15,20,32,.78))}
+.panel.on{flex:7;border-color:var(--acc)}.panel:hover{text-decoration:none}
+.panel .vt{position:absolute;left:50%;bottom:22px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font-weight:700;letter-spacing:.04em;white-space:nowrap;text-shadow:0 2px 8px #000;transition:opacity .2s}
+.panel.on .vt{opacity:0}
+.panel .in{position:absolute;left:0;right:0;bottom:0;padding:22px;opacity:0;transform:translateY(10px);transition:opacity .3s .15s,transform .3s .15s;pointer-events:none}
+.panel.on .in{opacity:1;transform:none;pointer-events:auto}
+.panel .in h3{margin:0 0 6px;font-size:24px}.panel .in p{margin:0 0 10px;color:#cfd8ea;font-size:15px;max-width:520px}
+.panel .go{display:inline-block;margin-top:6px;font-weight:600;color:var(--acc)}
+@media(max-width:760px){.acc{flex-direction:column;height:auto}.panel{flex:none;height:64px;transition:height .4s}.panel.on{height:330px}
+.panel .vt{writing-mode:horizontal-tb;transform:none;left:18px;bottom:auto;top:20px}}
+footer{padding:34px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>Víctor Tirado</b>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
 
-		<!-- CSS here -->
-            <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-            <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-            <link rel="stylesheet" href="assets/css/slicknav.css">
-            <link rel="stylesheet" href="assets/css/flaticon.css">
-            <link rel="stylesheet" href="assets/css/animate.min.css">
-            <link rel="stylesheet" href="assets/css/magnific-popup.css">
-            <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
-            <link rel="stylesheet" href="assets/css/themify-icons.css">
-            <link rel="stylesheet" href="assets/css/slick.css">
-            <link rel="stylesheet" href="assets/css/nice-select.css">
-            <link rel="stylesheet" href="assets/css/style.css">
-   </head>
+<main>
+<div class="wrap hero">
+  <small>Technical Artist · Barcelona</small>
+  <h1>2D pipelines, <span>Spine</span> and asset optimisation</h1>
+  <p>I take finished 2D art and animation into the engine, make it run fast and automate the repetitive work, so artists and developers ship cleaner and faster.</p>
+  <a class="btn p" href="#projects">See projects</a>
+  <a class="btn" href="https://github.com/VictorTirado">GitHub</a>
+  <a class="btn" href="#contact">Contact</a>
+</div>
 
-   <body>
-    <!-- Preloader Start -->
-    <div id="preloader-active">
-        <div class="preloader d-flex align-items-center justify-content-center">
-            <div class="preloader-inner position-relative">
-                <div class="preloader-circle"></div>
-                <div class="preloader-img pere-text">
-                    <img src="assets/img/logo/loder.jpg" alt="">
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Preloader Start -->
-    <header>
-        <!-- Header Start -->
-        <div class="header-area">
-                <div class="main-header  header-sticky">
-                    <div class="container-fluid">
-                        <div class="row align-items-center">
-                            <!-- Logo -->
-                            <div class="col-xl-2 col-lg-2 col-md-1">
-                                <div class="logo">
-                                    <a href="index.html"><img src="assets/img/logo/logo.png" alt=""></a>
-                                </div>
-                            </div>
-                            <div class="col-xl-10 col-lg-10 col-md-10">
-                                <div class="menu-main d-flex align-items-center justify-content-end">
-                                    <!-- Main-menu -->
-                                    <div class="main-menu f-right d-none d-lg-block">
-                                        <nav> 
-                                            <ul id="navigation">
-                                                <li><a href="index.html">Home</a></li>
-                                                <!-- <li><a href="about.html">About</a></li>
-                                                <li><a href="services.html">Services</a></li> -->
-                                                <li><a href="portfolio.html">Projects</a></li>
-                                                <!-- <li><a href="#">Page</a>
-                                                    <ul class="submenu">
-                                                        <li><a href="blog.html">Blog</a></li>
-                                                        <li><a href="blog_details.html">Blog Details</a></li>
-                                                        <li><a href="elements.html">Element</a></li>
-                                                        <li><a href="portfolio_details.html">Portfolio Details</a></li>
-                                                    </ul>
-                                                </li> -->
-                                                <li><a href="contact.html">Contact</a></li>
-                                            </ul>
-                                        </nav>
-                                    </div>
-                                    <!-- <div class="header-right-btn f-right d-none d-xl-block ml-20">
-                                        <a href="#" class="btn header-btn">Get Free Consultent</a>
-                                    </div> -->
-                                </div>
-                            </div>   
-                            <!-- Mobile Menu -->
-                            <div class="col-12">
-                                <div class="mobile_menu d-block d-lg-none"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-        </div>
-        <!-- Header End -->
-    </header>
-    <main>
+<section id="about"><div class="wrap">
+  <h2>What I do</h2>
+  <div class="grid3">
+    <div class="card"><h3>⚡ Optimisation</h3><p>Sprite sheets, atlases, textures and Spine rigs tuned for memory, draw calls and frame rate, checked with the engine profilers.</p></div>
+    <div class="card"><h3>🛠️ Tools &amp; automation</h3><p>Scripts in Python, GDScript and C# for batch export, renaming and resizing, plus naming and export standards.</p></div>
+    <div class="card"><h3>🦴 2D animation pipelines</h3><p>Spine rigging and skeletal animation, from layered art to working assets in Godot and Unity.</p></div>
+  </div>
+</div></section>
 
-        <!-- slider Area Start-->
-        <div class="slider-area ">
-            <div class="slider-active">
-                <!-- Single Slider -->
-                <div class="single-slider slider-height d-flex align-items-center">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-xl-6 col-lg-6 col-md-8">
-                                <div class="hero__caption">
-                                    <!-- <span data-animation="fadeInUp" data-delay=".4s">Get Every Single Solutions.</span> -->
-                                    <h1 data-animation="fadeInUp" data-delay=".6s">Hi everyone, I'm Víctor Tirado</h1>
-                                    <P data-animation="fadeInUp" data-delay=".8s" >I love doing video games, this portfolio is a representation of what I learnt during the years in the degree. In it you can see some projects where I have been involved in both code, art or design. </P>
-                                    <!-- Hero-btn -->
-                                    <!-- <div class="hero__btn">
-                                        <a href="industries.html" class="btn hero-btn"  data-animation="fadeInLeft" data-delay=".8s">Learn More</a>
-                                        <a href="industries.html" class="btn border-btn ml-15" data-animation="fadeInRight" data-delay="1.0s">Hire Me</a>
-                                    </div> -->
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Single Slider -->
-                <!-- <div class="single-slider slider-height d-flex align-items-center">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-xl-6 col-lg-6 col-md-8">
-                                <div class="hero__caption">
-                                    <span data-animation="fadeInUp" data-delay=".4s">Get Every Single Solutions.</span>
-                                    <h1 data-animation="fadeInUp" data-delay=".6s">I’m Designer Haris F. Watson</h1>
-                                    <P data-animation="fadeInUp" data-delay=".8s" >jhorem rfpsum golor sidt amet, consectetur adipiscing elit, eiusmod tempor incididunt utcjhg labore bet dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</P>
-                                   
-                                    <div class="hero__btn">
-                                        <a href="industries.html" class="btn hero-btn"  data-animation="fadeInLeft" data-delay=".8s">Learn More</a>
-                                        <a href="industries.html" class="btn border-btn ml-15" data-animation="fadeInRight" data-delay="1.0s">Hire Me</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div> -->
-            </div>
-        </div>
-        <!-- slider Area End-->
-        <!-- About Area start -->
-        <!-- <section class="about-area section-paddingt30">
-            <div class="container">
-                <div class="row ">
-                    <div class="col-lg-5">
-                        <div class="about-caption mb-50">
-                            <h3>Designing With Passion While Exploring The World.</h3>
-                            <p class="pera1">Consectetur adipiscing elit, sed do eiusmod tempor ididunt ut labore et dolore magna aliqua. Quis ipsum suspendisces gravida. Risus commodo viverra sebfd dho eiusmod tempor maecenas accumsan lacus.</p>
-                            <p>Consectetur adipiscing elit, sed do eiusmod tempor ididunt ut labore et dolore magna aliqua. </p>
-                        </div>
-                    </div>
-                    <div class="col-lg-5 offset-lg-1">
-                        <div class="about-caption2">
-                            <h3>Any Type Of Query<br> & Discussion.</h3>
-                            <p>Late talk with me</p>
-                           <div class="send-cv">
-                                <a href="#">hire@colorlib.com</a>
-                                <i class="ti-arrow-right"></i>
-                           </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section> -->
-        <!-- About Area End -->
-        <!-- Categories Area Start -->
-        <!-- <section class="categories-area section-padding3">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-6">
-                        
-                        <div class="section-tittle mb-70">
-                            <h2>What Services you will Get from me!</h2>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-lg-4 col-md-6 col-sm-6">
-                        <div class="single-cat text-center mb-50">
-                            <div class="cat-icon">
-                                <span class="flaticon-pen"></span>
-                            </div>
-                            <div class="cat-cap">
-                                <h5><a href="services.html">UI/UX Design</a></h5>
-                                <p>Free resource that will help nderstand thecv designc process and improve theroi  nderstand the design process andisei impro are of vquality.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-6">
-                        <div class="single-cat text-center mb-50">
-                            <div class="cat-icon">
-                                <span class="flaticon-speaker"></span>
-                            </div>
-                            <div class="cat-cap">
-                                <h5><a href="services.html">Digital Marketing</a></h5>
-                                <p>Free resource that will help nderstand thecv designc process and improve theroi  nderstand the design process andisei impro are of vquality.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-6">
-                        <div class="single-cat text-center mb-50">
-                            <div class="cat-icon">
-                                <span class="flaticon-portfolio"></span>
-                            </div>
-                            <div class="cat-cap">
-                                <h5><a href="services.html">Website Design</a></h5>
-                                <p>Free resource that will help nderstand thecv designc process and improve theroi  nderstand the design process andisei impro are of vquality.</p>
-                            </div>
-                        </div>
-                    </div>
-                 </div>
-            </div>
-        </section> -->
-        <!-- Categories Area End -->
-        <!-- Services Area Start -->
-        <section class="services-area  services-padding">
-            <p style="margin-left: 370px;font-size: 30px;">Here you can check some of the projects, if you are interested to see all</p>
-            <a  href = "portfolio.html"class="button"  style="background-color: rgb(0, 66, 207); border-radius: 4px;margin-left: 370px;  padding: 15px 32px;"type="button">Click here</a>
-            <div class="container">
-               <div class="project-heading mb-35">
-                    <div class="row align-items-end">
-                        <div class="col-lg-6">
-                            <!-- Section Tittle -->
-                            <!-- <div class="section-tittle">
-                                <h2>What Services you will Get from me!</h2>
-                            </div> -->
-                        </div>
-                        <div class="col-lg-6">
-                            <div class="properties__button">
-                                <!--Nav Button  -->                                            
-                                <nav>
-                                    <div class="nav nav-tabs" id="nav-tab" role="tablist">
-                                        <!-- <a class="nav-item nav-link active" id="nav-home-tab" data-toggle="tab" href="#nav-home" role="tab" aria-controls="nav-home" aria-selected="false"> All</a> -->
-                                        <!-- <a class="nav-item nav-link" id="nav-profile-tab" data-toggle="tab" href="#nav-profile" role="tab" aria-controls="nav-profile" aria-selected="false"> Games</a>
-                                        <a class="nav-item nav-link" id="nav-contact-tab" data-toggle="tab" href="#nav-contact" role="tab" aria-controls="nav-contact" aria-selected="false">Researches</a> -->
-                                        <!-- <a class="nav-item nav-link" id="nav-last-tab" data-toggle="tab" href="#nav-last" role="tab" aria-controls="nav-contact" aria-selected="false">UI/UX </a>
-                                        <a class="nav-item nav-link" id="nav-technology" data-toggle="tab" href="#nav-techno" role="tab" aria-controls="nav-contact" aria-selected="false">Web Design</a> -->
-                                    </div>
-                                </nav>
-                                <!--End Nav Button  -->
-                            </div>
-                        </div>
-                    </div>
-               </div>
-                <div class="row">
-                    <div class="col-12">
-                        <!-- Nav Card -->
-                        <div class="tab-content active" id="nav-tabContent">
-                            <!-- card ONE -->
-                            <div class="tab-pane fade active show" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab">           
-                                <div class="services-caption">
-                                    <div class="row">
-                                        <div class="col-lg-4 col-md-4 col-sm-4">
-                                            <!-- Single -->
-                                            <div class="single-services mb-30">
-                                                <a href="D&D.html">
-                                                <img src="assets/img/Projects/Project II/ezgif.com-resize (3).gif" alt="">
-                                            </a>
-                                            </div>
-                                        </div>
-                                        <!-- <div class="col-lg-4 col-md-4 col-sm-4">
-                                            <div class="row">
-                                                <div class="col-lg-12">
-                                                   
-                                                    <div class="single-services mb-30">
-                                                        <img src="assets/img/Projects/Gunbird/gin_gunbird.gif" alt="">
-                                                    </div>
-                                                </div>
-                                                <div class="col-lg-12">
-                                                   
-                                                    <div class="single-services mb-30">
-                                                        <img src="assets/img/Projects/Bull Engine/gif.gif" alt="">
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div> -->
-                                        <div class="col-lg-4 col-md-4 col-sm-4">
-                                            <!-- Single -->
-                                            <div class="single-services mb-30">
-                                                <a href="BullEngine.html">
-                                                <img src="assets/img/Projects/Bull Engine/gif.gif" alt="">
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-4 col-md-4 col-sm-4">
-                                            <!-- Single -->
-                                            <div class="single-services mb-30">
-                                                <a href="Gunbird.html">
-                                                <img src="assets/img/Projects/Gunbird/gin_gunbird.gif" alt="">
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-4 col-md-4 col-sm-4">
-                                            <!-- Single -->
-                                            <div class="single-services mb-30">
-                                                <a href="TheChat.html">
-                                                <img src="assets/img/Projects/TheChat/ezgif.com-video-to-gif (5).gif" alt="">
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-4 col-md-4 col-sm-4">
-                                            <!-- Single -->
-                                            <div class="single-services mb-30">
-                                                <a href="TheWitcher.html">
-                                                <img src="assets/img/Projects/Project III/ezgif.com-resize (4).gif" alt="">
-                                            </div>
-                                        </div>
-                                       
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    <!-- End Nav Card -->
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Brand Area End -->
-       
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p style="color:var(--mut);margin:-10px 0 22px">Made during my degree in Videogame Design and Development (CITM, UPC), working in teams from 2 to 37 people.</p>
+  <div class="acc" id="acc">
+    <a class="panel on" href="Vuforia.html" style="--bg:url('assets/img/Logos/VR.png')"><span class="vt">Wizard's Power VR</span><div class="in"><h3>Wizard's Power VR</h3><p>Western-style wizard duel in augmented reality. Game design, Vuforia integration and character art.</p><div><span class="tag">Unity</span><span class="tag">Vuforia</span><span class="tag">AR</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="TownHall.html" style="--bg:url('assets/img/Logos/AI.png')"><span class="vt">Town Hall Defense</span><div class="in"><h3>Town Hall Defense</h3><p>Defend a city for 10 nights: manage workers, resources and soldiers. Game design, mechanics and AI.</p><div><span class="tag">Unity</span><span class="tag">NodeCanvas</span><span class="tag">AI</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="TheChat.html" style="--bg:url('assets/img/Logos/GameJam.png')"><span class="vt">The Chat</span><div class="in"><h3>The Chat</h3><p>30-hour game jam on the theme of happiness: survive negative emojis by shooting them into happy faces.</p><div><span class="tag">Unity</span><span class="tag">Game jam</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="BullEngine.html" style="--bg:url('assets/img/Logos/BullEngine.png')"><span class="vt">Bull Engine</span><div class="in"><h3>Bull Engine</h3><p>3D engine in C++: FBX loading, hierarchy, inspector, scene serialization, own file format and Wwise audio.</p><div><span class="tag">C++</span><span class="tag">OpenGL</span><span class="tag">Wwise</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="D&amp;D.html" style="--bg:url('assets/img/Logos/Project2.png')"><span class="vt">D&amp;D: Wrath of Silumgar</span><div class="in"><h3>D&amp;D: Wrath of Silumgar</h3><p>RPG made by seven people. I designed maps, enemies, narrative and balance.</p><div><span class="tag">C++</span><span class="tag">SDL</span><span class="tag">Tiled</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="TheWitcher.html" style="--bg:url('assets/img/Logos/Project3.png')"><span class="vt">The Witcher: A bard's tale</span><div class="in"><h3>The Witcher: A bard's tale</h3><p>Two-player co-op beat'em up by a team of 37. I modelled and textured props, textured enemies and animated some of them.</p><div><span class="tag">Maya</span><span class="tag">3ds Max</span><span class="tag">Substance Painter</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="Wizards Power.html" style="--bg:url('assets/img/Logos/WizardsPower.png')"><span class="vt">Wizard's Power</span><div class="in"><h3>Wizard's Power</h3><p>Side scroller with a wizard, two levels and a dragon boss. Level design, abilities and art.</p><div><span class="tag">C++</span><span class="tag">Tiled</span><span class="tag">2D art</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="NinjaWay2.html" style="--bg:url('assets/img/Logos/NinjaWay2.png')"><span class="vt">Ninja Way 2</span><div class="in"><h3>Ninja Way 2</h3><p>Platformer with new abilities. Level design, mechanics, A* pathfinding AI and basic UI.</p><div><span class="tag">C++</span><span class="tag">Tiled</span><span class="tag">A*</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="ZooPinball.html" style="--bg:url('assets/img/Logos/ZooPinball.png')"><span class="vt">Zoo Pinball</span><div class="in"><h3>Zoo Pinball</h3><p>Pinball to learn 2D physics. Ball physics, score combos and art.</p><div><span class="tag">C++</span><span class="tag">Box2D</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="Gunbird.html" style="--bg:url('assets/img/Logos/Project1.png')"><span class="vt">Gunbird tribute</span><div class="in"><h3>Gunbird tribute</h3><p>Arcade shooter remake by four people. Maps, characters, enemies, damage balancing and QA.</p><div><span class="tag">C++</span><span class="tag">SDL</span></div><span class="go">View project →</span></div></a>
+  </div>
+  <p style="margin-top:20px">More code on <a href="https://github.com/VictorTirado">GitHub</a>, including the VR strategy game <a href="https://github.com/VictorTirado/RTSGame">RTSGame</a> (Unity) and <a href="https://youtu.be/nwHWcG5GWqA">its video</a>.</p>
+</div></section>
 
-    </main>
-    <footer>
-        <!-- Footer Start-->
-        <div class="footer-area">
-            <div class="container">
-               <div class="footer-top footer-padding">
-                   <div class="row justify-content-center">
-                       <div class="col-lg-6">
-                            <!-- <div class="footer-top-cap text-center">
-                                <img src="assets/img/logo/logo2_footer.png" alt="">
-                                <span><a href="#">victortf06@gmail.com</a></span>
-                                
-                            </div> -->
-                       </div>
-                   </div>
-               </div>
-                <div class="footer-bottom">
-                    <div class="row d-flex justify-content-between align-items-center">
-                        <div class="col-xl-9 col-lg-8">
-                            <div class="footer-copy-right">
-                                <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-                            </div>
-                        </div>
-                        <div class="col-xl-3 col-lg-4">
-                            <!-- Footer Social -->
-                            <!-- <div class="footer-social f-right">
-                                <a>Stay Connected</a>
-                                <a href="#"><i class="fab fa-twitter"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a href="#"><i class="fas fa-globe"></i></a>
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                            </div> -->
-                        </div>
-                    </div>
-               </div>
-            </div>
-        </div>
-        <!-- Footer End-->
-    </footer>
-    <!-- Scroll Up -->
-    <div id="back-top" >
-        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
-    </div>
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="card"><ul class="clean">
+    <li><b>Technical Artist</b> · Zitro <span>09/2025 – present</span></li>
+    <li><b>QA Tester</b> · Zitro <span>04/2024 – 09/2025</span></li>
+    <li><b>2D Animator</b> · Innovamat <span>12/2020 – 04/2024</span></li>
+    <li><b>Degree in Videogame Design and Development</b> · UPC (CITM) <span>2016 – 2021</span></li>
+  </ul></div>
+</div></section>
 
-    <!-- JS here -->
-		<!-- All JS Custom Plugins Link Here here -->
-        <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
-		<!-- Jquery, Popper, Bootstrap -->
-		<script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
-        <script src="./assets/js/popper.min.js"></script>
-        <script src="./assets/js/bootstrap.min.js"></script>
-	    <!-- Jquery Mobile Menu -->
-        <script src="./assets/js/jquery.slicknav.min.js"></script>
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Open to Technical Artist roles. Email me at <a href="mailto:victortf06@gmail.com">victortf06@gmail.com</a>, or find me on <a href="https://github.com/VictorTirado">GitHub</a>.</p>
+</div></section>
+</main>
 
-		<!-- Jquery Slick , Owl-Carousel Plugins -->
-        <script src="./assets/js/owl.carousel.min.js"></script>
-        <script src="./assets/js/slick.min.js"></script>
-		<!-- One Page, Animated-HeadLin -->
-        <script src="./assets/js/wow.min.js"></script>
-		<script src="./assets/js/animated.headline.js"></script>
-        <script src="./assets/js/jquery.magnific-popup.js"></script>
-
-		<!-- Nice-select, sticky -->
-        <script src="./assets/js/jquery.nice-select.min.js"></script>
-		<script src="./assets/js/jquery.sticky.js"></script>
-        
-        <!-- contact js -->
-        <script src="./assets/js/contact.js"></script>
-        <script src="./assets/js/jquery.form.js"></script>
-        <script src="./assets/js/jquery.validate.min.js"></script>
-        <script src="./assets/js/mail-script.js"></script>
-        <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
-        
-		<!-- Jquery Plugins, main Jquery -->	
-        <script src="./assets/js/plugins.js"></script>
-        <script src="./assets/js/main.js"></script>
-        
-    </body>
+<footer><div class="wrap">© Víctor Tirado · Barcelona</div></footer>
+<script>
+(function(){var ps=[].slice.call(document.querySelectorAll('#acc .panel'));
+function act(p){ps.forEach(function(x){x.classList.toggle('on',x===p)})}
+ps.forEach(function(p){
+ p.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches&&innerWidth>760)act(p)});
+ p.addEventListener('focus',function(){act(p)});
+ p.addEventListener('click',function(e){if(!p.classList.contains('on')){e.preventDefault();act(p)}});
+});})();
+</script>
+</body>
 </html>
