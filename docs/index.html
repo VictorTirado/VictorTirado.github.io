@@ -4,7 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Víctor Tirado · Technical Artist</title>
-<meta name="description" content="Technical Artist specialised in 2D pipelines, Spine, asset optimisation and tools. Portfolio of game projects.">
+<meta name="description" content="Technical Artist in Barcelona: 2D pipelines, Spine, asset optimisation and tools. Portfolio with my thesis, animation reel and game projects.">
+<link rel="canonical" href="https://victortirado.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Víctor Tirado">
+<meta property="og:title" content="Víctor Tirado · Technical Artist"><meta property="og:description" content="Technical Artist in Barcelona: 2D pipelines, Spine, asset optimisation and tools. Portfolio with my thesis, animation reel and game projects.">
+<meta property="og:url" content="https://victortirado.github.io/"><meta property="og:image" content="https://victortirado.github.io/assets/img/og/default.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0f1420">
+
+
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg"><link rel="alternate icon" href="assets/img/favicon.ico">
 <style>
 :root{--bg:#0f1420;--panel:#171e2e;--line:#27314a;--txt:#e8ecf5;--mut:#9aa6c0;--acc:#5eb3ff;--acc2:#8f7bff}
@@ -39,6 +47,18 @@ h2{font-size:26px;margin:0 0 22px}
 .feat{border-color:#2f4a78;background:linear-gradient(180deg,#18233a,#171e2e)}
 ul.clean{list-style:none;padding:0;margin:0}ul.clean li{padding:7px 0;border-bottom:1px solid var(--line)}ul.clean li:last-child{border:0}
 ul.clean span{color:var(--mut);float:right;font-size:14px}
+.exp{padding:6px 22px}
+.exp details{border-bottom:1px solid var(--line)}.exp details:last-child{border:0}
+.exp summary{display:flex;align-items:center;gap:14px;padding:15px 0;cursor:pointer;list-style:none}
+.exp summary::-webkit-details-marker{display:none}
+.exp summary::before{content:"";flex:none;width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(-45deg);transition:transform .2s}
+.exp details[open] summary::before{transform:rotate(45deg)}
+.exp summary:hover .t{color:#fff}
+.exp .t{flex:1}.exp .d{color:var(--mut);font-size:14px;white-space:nowrap}
+.exp ul{margin:0 0 14px 22px;padding:0;color:var(--mut);font-size:15px;line-height:1.55}
+.exp li{margin:5px 0}
+.exp .lk{margin:0 0 16px 22px;font-size:15px}
+@media(max-width:600px){.exp summary{flex-wrap:wrap}.exp .d{width:100%;padding-left:22px}}
 .acc-full{padding:0 28px;margin:6px 0 0}
 .acc{display:flex;gap:10px;height:clamp(400px,54vh,560px)}
 .panel{position:relative;flex:1;min-width:0;border-radius:16px;overflow:hidden;background:var(--bg) center/cover,#0b0f19;border:1px solid var(--line);transition:flex .45s cubic-bezier(.2,.8,.2,1),border-color .2s;color:var(--txt)}
@@ -50,18 +70,45 @@ ul.clean span{color:var(--mut);float:right;font-size:14px}
 .panel.on .in{opacity:1;transform:none;pointer-events:auto}
 .panel .in h3{margin:0 0 6px;font-size:24px}.panel .in p{margin:0 0 10px;color:#cfd8ea;font-size:15px;max-width:520px}
 .panel .go{display:inline-block;margin-top:6px;font-weight:600;color:var(--acc)}
-@media(max-width:760px){.acc{flex-direction:column;height:auto}.panel{flex:none;height:64px;transition:height .4s}.panel.on{height:330px}
+@media(max-width:600px){.wrap{padding:0 16px}.acc-full{padding:0 16px}header .wrap{height:auto;min-height:58px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px;gap:2px 0}nav a{margin:0 14px 0 0;font-size:14px}.hero{padding:44px 0 36px}section{padding:34px 0}.btn{padding:10px 16px}}
+@media(max-width:760px){.acc{flex-direction:column;height:auto}.panel{flex:none;height:64px;transition:height .4s}.panel.on{flex:none;height:340px}
 .panel .vt{writing-mode:horizontal-tb;transform:none;left:18px;bottom:auto;top:20px}}
 .hero-grid{display:flex;align-items:center;justify-content:space-between;gap:40px}
 .hero-txt{flex:1}
 .me{width:320px;height:400px;object-fit:cover;border-radius:22px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.45)}
 @media(max-width:760px){.hero-grid{flex-direction:column-reverse;align-items:flex-start;gap:26px}.me{width:200px;height:250px}}
+.reel-wrap{margin-bottom:46px}
+.reel{display:block;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:21/9;background:#0b0f19;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.reel:hover video{transform:scale(1.03)}.reel:hover{text-decoration:none;border-color:var(--acc)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(15,20,32,.88))}
+.reel .cap{position:absolute;left:26px;right:26px;bottom:20px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;color:var(--txt)}
+.reel .cap b{font-size:22px;display:block}.reel .cap span{color:#cfd8ea;font-size:15px}
+.reel .cap i{font-style:normal;font-weight:600;color:var(--acc);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 10px;border-radius:99px;background:var(--panel);border:1px solid var(--line);font-size:14.5px;color:var(--txt);transition:border-color .15s,transform .15s}
+.chip:hover{border-color:var(--c);transform:translateY(-2px)}
+.chip .ic{width:20px;height:20px;flex:none;background:var(--c);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.chip .mono{width:22px;height:22px;flex:none;border-radius:5px;display:grid;place-items:center;font-size:11px;font-weight:800;letter-spacing:-.02em;color:var(--c);border:1.5px solid var(--c)}
+.panel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0;transition:opacity .5s}
+.panel video.show{opacity:1}
+.panel::before{z-index:1}.panel .vt,.panel .in{z-index:2}
+@media(max-width:600px){.reel{aspect-ratio:16/10}.reel .cap{left:16px;right:16px;bottom:14px}.reel .cap b{font-size:18px}.reel .cap span{display:none}}
+.panel .meta{display:flex;flex-direction:column;gap:2px;margin-bottom:8px;font-size:12.5px}
+.panel .cat{text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--acc)}
+.panel .role{color:#cfd8ea;font-size:13.5px}
+.more{margin-top:34px}.more h3{margin:0 0 10px;font-size:18px}
+.more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.more a{display:block;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--txt);transition:border-color .15s,transform .15s}
+.more a:hover{border-color:var(--acc);transform:translateY(-2px);text-decoration:none}
+.more b{display:block}.more span{color:var(--mut);font-size:13.5px}
+nav a.cvl{color:var(--acc);border:1px solid var(--line);border-radius:7px;padding:4px 11px}nav a.cvl:hover{border-color:var(--acc)}
 footer{padding:34px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
 <header><div class="wrap"><b>Víctor Tirado</b>
-<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="cvl" href="assets/docs/Victor_Tirado_CV.pdf" download="Victor_Tirado_CV.pdf">CV</a></nav></div></header>
 
 <main>
 <div class="wrap hero hero-grid">
@@ -70,11 +117,17 @@ footer{padding:34px 0;color:var(--mut);font-size:14px;border-top:1px solid var(-
   <h1>2D pipelines, <span>Spine</span> and asset optimisation</h1>
   <p>I take finished 2D art and animation into the engine, make it run fast and automate the repetitive work, so artists and developers ship cleaner and faster.</p>
   <a class="btn p" href="#projects">See projects</a>
+  <a class="btn" href="assets/docs/Victor_Tirado_CV.pdf" download="Victor_Tirado_CV.pdf">⬇ Download CV</a>
   <a class="btn" href="https://github.com/VictorTirado">GitHub</a>
   <a class="btn" href="#contact">Contact</a>
   </div>
   <img class="me" src="assets/img/victor.webp" width="320" height="400" alt="Víctor Tirado">
 </div>
+
+<div class="wrap reel-wrap"><a class="reel" href="AnimationReel.html" aria-label="Watch my 2D animation reel">
+  <video autoplay muted loop playsinline preload="metadata" poster="assets/img/Projects/AnimationReel/hero-poster.webp" aria-hidden="true"><source src="assets/img/Projects/AnimationReel/hero-loop.mp4" type="video/mp4"></video>
+  <div class="cap"><div><b>2D Animation Reel</b><span>Characters, acting and backgrounds from 3+ years as a 2D animator at Innovamat</span></div><i>Watch the full reel →</i></div>
+</a></div>
 
 <section id="about"><div class="wrap">
   <h2>What I do</h2>
@@ -83,55 +136,81 @@ footer{padding:34px 0;color:var(--mut);font-size:14px;border-top:1px solid var(-
     <div class="card"><h3>🛠️ Tools &amp; automation</h3><p>Scripts in Python, GDScript and C# for batch export, renaming and resizing, plus naming and export standards.</p></div>
     <div class="card"><h3>🦴 2D animation pipelines</h3><p>Spine rigging and skeletal animation, from layered art to working assets in Godot and Unity.</p></div>
   </div>
+  <div class="tools" aria-label="Tools"><span class="chip" style="--c:#478CBF"><span class="ic" style="--m:url(assets/img/tools/godotengine.svg)"></span>Godot</span><span class="chip" style="--c:#e8ecf5"><span class="ic" style="--m:url(assets/img/tools/unity.svg)"></span>Unity</span><span class="chip" style="--c:#ff6a4d"><span class="mono">Sp</span>Spine</span><span class="chip" style="--c:#4b8bbe"><span class="ic" style="--m:url(assets/img/tools/python.svg)"></span>Python</span><span class="chip" style="--c:#3fa83c"><span class="ic" style="--m:url(assets/img/tools/csharp.svg)"></span>C#</span><span class="chip" style="--c:#3b8fd9"><span class="ic" style="--m:url(assets/img/tools/cplusplus.svg)"></span>C++</span><span class="chip" style="--c:#f5a623"><span class="mono">Tp</span>TexturePacker</span><span class="chip" style="--c:#9999ff"><span class="mono">Ae</span>After Effects</span><span class="chip" style="--c:#31a8ff"><span class="mono">Ps</span>Photoshop</span><span class="chip" style="--c:#37a5cc"><span class="mono">Ma</span>Maya</span><span class="chip" style="--c:#22c5b5"><span class="mono">3d</span>3ds Max</span><span class="chip" style="--c:#e87d0d"><span class="ic" style="--m:url(assets/img/tools/blender.svg)"></span>Blender</span><span class="chip" style="--c:#f05032"><span class="ic" style="--m:url(assets/img/tools/git.svg)"></span>Git</span><span class="chip" style="--c:#2684ff"><span class="ic" style="--m:url(assets/img/tools/jira.svg)"></span>Jira</span></div>
 </div></section>
 
 <section id="projects"><div class="wrap">
   <h2>Projects</h2>
-  <p style="color:var(--mut);margin:-10px 0 22px">Made during my degree in Videogame Design and Development (CITM, UPC), working in teams from 2 to 37 people.</p>
+  <p style="color:var(--mut);margin:-10px 0 22px">Selected work: my animation reel and projects from my degree in Videogame Design and Development (CITM, UPC), in teams from 1 to 37 people.</p>
   </div>
   <div class="acc-full">
   <div class="acc" id="acc">
-    <a class="panel on" href="RealmsOfConquest.html" style="--bg:url('assets/img/Projects/RealmsOfConquest/map2.webp')"><span class="vt">Realms of Conquest</span><div class="in"><h3>Realms of Conquest</h3><p>My bachelor's thesis: an RTS prototype in virtual reality. Solo development, from planning to a playable gold build.</p><div><span class="tag">Unity</span><span class="tag">VR</span><span class="tag">C#</span><span class="tag">Thesis</span></div><span class="go">View project →</span></div></a>
-        <a class="panel" href="AnimationReel.html" style="--bg:url('assets/img/Projects/AnimationReel/poster.webp')"><span class="vt">2D Animation Reel</span><div class="in"><h3>2D Animation Reel</h3><p>My work as a 2D animator at Innovamat: characters, acting and backgrounds for animated educational content.</p><div><span class="tag">2D animation</span><span class="tag">Reel</span><span class="tag">Innovamat</span></div><span class="go">Watch the reel →</span></div></a>
-<a class="panel" href="Vuforia.html" style="--bg:url('assets/img/Projects/Vuforia/Imagen1.webp')"><span class="vt">Wizard's Power VR</span><div class="in"><h3>Wizard's Power VR</h3><p>Western-style wizard duel in augmented reality. Game design, Vuforia integration and character art.</p><div><span class="tag">Unity</span><span class="tag">Vuforia</span><span class="tag">AR</span></div><span class="go">View project →</span></div></a>
-    <a class="panel" href="TownHall.html" style="--bg:url('assets/img/Projects/AI/im1.webp')"><span class="vt">Town Hall Defense</span><div class="in"><h3>Town Hall Defense</h3><p>Defend a city for 10 nights: manage workers, resources and soldiers. Game design, mechanics and AI.</p><div><span class="tag">Unity</span><span class="tag">NodeCanvas</span><span class="tag">AI</span></div><span class="go">View project →</span></div></a>
-    <a class="panel" href="BullEngine.html" style="--bg:url('assets/img/Projects/Bull%20Engine/im.webp')"><span class="vt">Bull Engine</span><div class="in"><h3>Bull Engine</h3><p>3D engine in C++: FBX loading, hierarchy, inspector, scene serialization, own file format and Wwise audio.</p><div><span class="tag">C++</span><span class="tag">OpenGL</span><span class="tag">Wwise</span></div><span class="go">View project →</span></div></a>
-    <a class="panel" href="D&amp;D.html" style="--bg:url('assets/img/Projects/Project%20II/loot.webp')"><span class="vt">D&amp;D: Wrath of Silumgar</span><div class="in"><h3>D&amp;D: Wrath of Silumgar</h3><p>RPG made by seven people. I designed maps, enemies, narrative and balance.</p><div><span class="tag">C++</span><span class="tag">SDL</span><span class="tag">Tiled</span></div><span class="go">View project →</span></div></a>
-    <a class="panel" href="TheWitcher.html" style="--bg:url('assets/img/Projects/Project%20III/TheWitcherVid.webp')"><span class="vt">The Witcher: A bard's tale</span><div class="in"><h3>The Witcher: A bard's tale</h3><p>Two-player co-op beat'em up by a team of 37. I modelled and textured props, textured enemies and animated some of them.</p><div><span class="tag">Maya</span><span class="tag">3ds Max</span><span class="tag">Substance Painter</span></div><span class="go">View project →</span></div></a>
-    <a class="panel" href="NinjaWay2.html" style="--bg:url('assets/img/Projects/Ninja%20Way2/image1.webp')"><span class="vt">Ninja Way 2</span><div class="in"><h3>Ninja Way 2</h3><p>Platformer with new abilities. Level design, mechanics, A* pathfinding AI and basic UI.</p><div><span class="tag">C++</span><span class="tag">Tiled</span><span class="tag">A*</span></div><span class="go">View project →</span></div></a>
-    <a class="panel" href="ZooPinball.html" style="--bg:url('assets/img/covers/zoo.webp')"><span class="vt">Zoo Pinball</span><div class="in"><h3>Zoo Pinball</h3><p>Pinball to learn 2D physics. Ball physics, score combos and art.</p><div><span class="tag">C++</span><span class="tag">Box2D</span></div><span class="go">View project →</span></div></a>
-    <a class="panel" href="Gunbird.html" style="--bg:url('assets/img/Projects/Gunbird/img2.webp')"><span class="vt">Gunbird tribute</span><div class="in"><h3>Gunbird tribute</h3><p>Arcade shooter remake by four people. Maps, characters, enemies, damage balancing and QA.</p><div><span class="tag">C++</span><span class="tag">SDL</span></div><span class="go">View project →</span></div></a>
+    <a class="panel on" href="AnimationReel.html" data-v="assets/img/Projects/AnimationReel/hero-loop.mp4" style="--bg:url('assets/img/Projects/AnimationReel/poster.webp')"><span class="vt">2D Animation Reel</span><div class="in"><div class="meta"><span class="cat">2D animation</span><span class="role">2D animator</span></div><h3>2D Animation Reel</h3><p>My work as a 2D animator at Innovamat: characters, acting and backgrounds for animated educational content.</p><div><span class="tag">2D animation</span><span class="tag">Reel</span><span class="tag">Innovamat</span></div><span class="go">Watch the reel →</span></div></a>
+    <a class="panel" href="RealmsOfConquest.html" data-v="assets/img/Projects/RealmsOfConquest/gameplay1.mp4" style="--bg:url('assets/img/Projects/RealmsOfConquest/map2.webp')"><span class="vt">Realms of Conquest</span><div class="in"><div class="meta"><span class="cat">VR game</span><span class="role">Solo developer</span></div><h3>Realms of Conquest</h3><p>My bachelor's thesis: an RTS prototype in virtual reality. Solo development, from planning to a playable gold build.</p><div><span class="tag">Unity</span><span class="tag">VR</span><span class="tag">C#</span><span class="tag">Thesis</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="BullEngine.html" data-v="assets/img/Projects/Bull%20Engine/gif.mp4" style="--bg:url('assets/img/Projects/Bull%20Engine/im.webp')"><span class="vt">Bull Engine</span><div class="in"><div class="meta"><span class="cat">Engine &amp; tools</span><span class="role">Engine programmer · team of 2</span></div><h3>Bull Engine</h3><p>3D engine in C++ built with a classmate. I made the hierarchy, inspector, scene serialization, file format, time manager and Wwise audio.</p><div><span class="tag">C++</span><span class="tag">OpenGL</span><span class="tag">Wwise</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="D&amp;D.html" data-v="assets/img/Projects/Project%20II/ezgif.com-resize%20(3).mp4" style="--bg:url('assets/img/Projects/Project%20II/loot.webp')"><span class="vt">D&amp;D: Wrath of Silumgar</span><div class="in"><div class="meta"><span class="cat">Game design</span><span class="role">Game &amp; level designer · team of 7</span></div><h3>D&amp;D: Wrath of Silumgar</h3><p>RPG made by seven people. I designed maps, enemies, narrative and balance.</p><div><span class="tag">C++</span><span class="tag">SDL</span><span class="tag">Tiled</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="TheWitcher.html" data-v="assets/img/Projects/Project%20III/ezgif.com-resize%20(4).mp4" style="--bg:url('assets/img/Projects/Project%20III/TheWitcherVid.webp')"><span class="vt">The Witcher: A bard's tale</span><div class="in"><div class="meta"><span class="cat">3D art</span><span class="role">3D artist · team of 37</span></div><h3>The Witcher: A bard's tale</h3><p>Two-player co-op beat'em up by a team of 37. I modelled and textured props, textured enemies and animated some of them.</p><div><span class="tag">Maya</span><span class="tag">3ds Max</span><span class="tag">Substance Painter</span></div><span class="go">View project →</span></div></a>
+    <a class="panel" href="Vuforia.html" style="--bg:url('assets/img/Projects/Vuforia/Imagen1.webp')"><span class="vt">Wizard's Power VR</span><div class="in"><div class="meta"><span class="cat">AR game</span><span class="role">Game designer &amp; AR integration · team of 2</span></div><h3>Wizard's Power VR</h3><p>Western-style wizard duel in augmented reality. Game design, Vuforia integration and character art.</p><div><span class="tag">Unity</span><span class="tag">Vuforia</span><span class="tag">AR</span></div><span class="go">View project →</span></div></a>
   </div>
   </div>
+  <div class="wrap more"><h3>More projects</h3><ul><li><a href="TownHall.html"><b>Town Hall Defense</b><span>Game designer &amp; AI programmer · Unity</span></a></li><li><a href="NinjaWay2.html"><b>Ninja Way 2</b><span>Level designer &amp; gameplay programmer · C++</span></a></li><li><a href="ZooPinball.html"><b>Zoo Pinball</b><span>Gameplay programmer &amp; artist · C++, Box2D</span></a></li><li><a href="Gunbird.html"><b>Gunbird tribute</b><span>Artist, gameplay &amp; QA · C++, SDL</span></a></li></ul></div>
   <div class="wrap">
   <p style="margin-top:20px">More code on <a href="https://github.com/VictorTirado">GitHub</a>, including the code of my thesis, <a href="https://github.com/VictorTirado/RTSGame">RTSGame</a> (Unity).</p>
 </div></section>
 
 <section id="experience"><div class="wrap">
   <h2>Experience</h2>
-  <div class="card"><ul class="clean">
-    <li><b>Technical Artist</b> · Zitro <span>09/2025 – present</span></li>
-    <li><b>QA Tester</b> · Zitro <span>04/2024 – 09/2025</span></li>
-    <li><b>2D Animator</b> · Innovamat <span>12/2020 – 04/2024</span></li>
-    <li><b>Degree in Videogame Design and Development</b> · UPC (CITM) <span>2016 – 2021</span></li>
-  </ul></div>
+  <div class="card exp">
+    <details open><summary><span class="t"><b>Technical Artist</b> · Zitro</span><span class="d">09/2025 – present</span></summary>
+      <ul>
+        <li>Optimise sprite sheets, textures, atlases and Spine rigs for performance, checking the results with the Godot Profiler.</li>
+        <li>Write Python, GDScript and C# tools that automate batch exporting, renaming and resizing.</li>
+        <li>Rig 2D characters and assets in Spine. Shipped on the MightyHammer game family.</li>
+      </ul></details>
+    <details><summary><span class="t"><b>QA Tester</b> · Zitro</span><span class="d">04/2024 – 09/2025</span></summary>
+      <ul>
+        <li>Ran manual and automated functional tests on slot games and tracked defects in Jira with reproduction steps.</li>
+      </ul></details>
+    <details><summary><span class="t"><b>2D Animator</b> · Innovamat</span><span class="d">12/2020 – 04/2024</span></summary>
+      <ul>
+        <li>Created original 2D animated videos for primary school children, from scratch.</li>
+        <li>Led the conversion of secondary school (ESO) content from static video into an interactive, RPG-style dialogue format.</li>
+        <li>Built sprite atlases and integrated 2D art and animation in Unity for published content.</li>
+        <li>Made motion graphics and promotional content with the marketing team.</li>
+      </ul>
+      <p class="lk"><a href="AnimationReel.html">Watch the animation reel →</a></p></details>
+    <details><summary><span class="t"><b>Degree in Videogame Design and Development</b> · UPC (CITM)</span><span class="d">2016 – 2021</span></summary>
+      <ul>
+        <li>Built a 3D engine in C++ (<a href="BullEngine.html">Bull Engine</a>) and a 2D game (<a href="D&amp;D.html">D&amp;D: Wrath of Silumgar</a>) in teams.</li>
+        <li>Final project: <i>Realms of Conquest</i>, a solo VR strategy game made in Unity.</li>
+      </ul>
+      <p class="lk"><a href="RealmsOfConquest.html">See the thesis project →</a></p></details>
+  </div>
 </div></section>
 
 <section id="contact"><div class="wrap">
   <h2>Contact</h2>
-  <p>Open to Technical Artist roles. Email me at <a href="mailto:victortf06@gmail.com">victortf06@gmail.com</a>, or find me on <a href="https://github.com/VictorTirado">GitHub</a>.</p>
+  <p>Open to Technical Artist roles. Email me at <a href="mailto:victortf06@gmail.com">victortf06@gmail.com</a>, or find me on <a href="https://github.com/VictorTirado">GitHub</a>. <a href="assets/docs/Victor_Tirado_CV.pdf" download="Victor_Tirado_CV.pdf">Download my CV (PDF)</a>.</p>
 </div></section>
 </main>
 
 <footer><div class="wrap">© Víctor Tirado · Barcelona</div></footer>
 <script>
 (function(){var ps=[].slice.call(document.querySelectorAll('#acc .panel'));
-function act(p){ps.forEach(function(x){x.classList.toggle('on',x===p)})}
+var fine=matchMedia('(hover:hover)').matches,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function vid(x,on){if(!x.dataset.v)return;var v=x._v;
+ if(!on){if(v){v.pause();v.classList.remove('show')}return}
+ if(!fine||rm||innerWidth<=760)return;
+ if(!v){v=x._v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.preload='auto';v.setAttribute('aria-hidden','true');v.src=x.dataset.v;x.insertBefore(v,x.firstChild);v.addEventListener('playing',function(){v.classList.add('show')})}
+ var r=v.play();if(r&&r.catch)r.catch(function(){})}
+function act(p){ps.forEach(function(x){var o=x===p;x.classList.toggle('on',o);vid(x,o)})}
+act(ps[0]);
 ps.forEach(function(p){
  p.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches&&innerWidth>760)act(p)});
  p.addEventListener('focus',function(){act(p)});
  p.addEventListener('click',function(e){if(!p.classList.contains('on')){e.preventDefault();act(p)}});
 });})();
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){var rv=document.querySelector('.reel video');if(rv){rv.removeAttribute('autoplay');rv.pause()}}
 </script>
 </body>
 </html>
